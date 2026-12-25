@@ -106,6 +106,7 @@ Zenoh is designed to provide a unified abstraction for pub/sub, query/reply, and
 
 ## ROS 2
 
+- [`aimdb`](https://github.com/aimdb-dev/aimdb/tree/main/aimdb-zenoh-connector) - Typed records for Rust applications that publish and subscribe to ROS 2 topics through `rmw_zenoh`, without a ROS installation.
 - [`rmw_zenoh`](http://github.com/ros2/rmw_zenoh) – Zenoh-based middleware implementation for ROS 2.
 - [`hiroz`](https://github.com/ZettaScaleLabs/hiroz) - High-performance Interoperable Robotics on Zenoh, ROS 2 compatible.
 - [`pico-ros`](https://github.com/pico-ros) - Lightweight ROS 2 implementation designed for resource-constrained devices, Built on top of [zenoh-pico](https://github.com/eclipse-zenoh/zenoh-pico)
